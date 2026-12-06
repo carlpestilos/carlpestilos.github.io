@@ -12,7 +12,7 @@ const profilePhoto = "/profile.jpg";
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Carl Pestilos | HOA Operations &amp; Workflow Automation</title>
-    <meta name="description" content="Carl Pestilos: Senior HOA Operations Specialist and Workflow Automation Engineer. Custom Google Apps Script, Tampermonkey and AutoHotkey tooling across 11,000+ managed properties." />
+    <meta name="description" content="Carl Pestilos: Senior HOA Operations Specialist and Workflow Automation Engineer. Custom Google Apps Script, Tampermonkey, Microsoft Power Automate, and AutoHotkey tooling across 11,000+ managed properties." />
     <meta name="theme-color" content="#111111" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -31,6 +31,7 @@ const profilePhoto = "/profile.jpg";
     <nav id="dot-nav" aria-label="Page sections">
       <a href="#home" class="is-active" aria-label="Home"><span class="dot-label">Home</span></a>
       <a href="#pipeline" aria-label="Process"><span class="dot-label">Process</span></a>
+      <a href="#toolkit" aria-label="Toolkit"><span class="dot-label">Toolkit</span></a>
       <a href="#experience" aria-label="Experience"><span class="dot-label">Experience</span></a>
       <a href="#skills" aria-label="Skills"><span class="dot-label">Skills</span></a>
       <a href="#education" aria-label="Education"><span class="dot-label">Education</span></a>
@@ -43,6 +44,7 @@ const profilePhoto = "/profile.jpg";
       <nav id="top-nav" aria-label="Quick navigation">
         <a href="#home" class="is-active" aria-label="Home"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg><span class="tb-tip">Home</span></a>
         <a href="#pipeline" aria-label="Process"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg><span class="tb-tip">Process</span></a>
+        <a href="#toolkit" aria-label="Toolkit"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg><span class="tb-tip">Toolkit</span></a>
         <a href="#experience" aria-label="Experience"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg><span class="tb-tip">Experience</span></a>
         <a href="#skills" aria-label="Skills"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg><span class="tb-tip">Skills</span></a>
         <a href="#education" aria-label="Education"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg><span class="tb-tip">Education</span></a>
@@ -102,7 +104,7 @@ const profilePhoto = "/profile.jpg";
 
         <div class="hero-body">
           <p class="text-base text-body max-w-xl mb-5 leading-relaxed">
-            I am an operations specialist who pairs deep HOA and property management expertise (high-volume ticket management, compliance workflows, and stakeholder communications) with hands-on automation engineering. My custom tooling, from Google Apps Script data pipelines to Tampermonkey browser automation and AutoHotkey file-watchers, has eliminated thousands of hours of manual work across 11,000+ managed properties while protecting clients from collection fees, liens, and late fees.
+            I am an operations specialist who pairs deep HOA and property management expertise (high-volume ticket management, compliance workflows, and stakeholder communications) with hands-on automation engineering. My custom tooling, from Google Apps Script data pipelines to Tampermonkey browser automation, Microsoft Power Automate local workflows, and AutoHotkey file-watchers, has eliminated thousands of hours of manual work across 11,000+ managed properties while protecting clients from collection fees, liens, and late fees.
           </p>
 
           <div class="hero-chips">
@@ -373,64 +375,12 @@ const profilePhoto = "/profile.jpg";
       </div>
     </section>
 
-    <!-- 3. WORK EXPERIENCE SECTION -->
-    <section id="experience" data-stack style="z-index:3" class="stack-card py-24 bg-canvas">
-      <div class="side-deco" style="--ay:20%;--by:75%" aria-hidden="true">
-        <div class="deco-card deco-left" style="top:12%;--d:-2s">
-          <div class="card-head">SOP checklist</div>
-          <ul class="tick"><li>Prepayments</li><li>Validation</li><li>Auto-Pull</li></ul>
-        </div>
-
-        <div class="deco-card deco-right" style="top:34%;--d:-3s">
-          <div class="card-head"><span class="traffic"></span>pull.gs</div>
-<pre><span class="k">const</span> data = <span class="f">partition</span>(
-  assignees
-);
-hub.<span class="f">collect</span>(data);</pre>
-        </div>
-      </div>
+    <!-- 3. TOOLKIT SECTION -->
+    <section id="toolkit" data-stack style="z-index:3" class="stack-card py-24 bg-surface-soft">
       <div class="max-w-5xl mx-auto px-6">
-        <h2 class="font-display d-lg text-ink text-center mb-16">
-          Work Experience
-        </h2>
-        
-        <!-- Highlights: shown wherever the floating side cards can't fit -->
-        <div class="hl-strip hl-row always" aria-label="Highlights">
-          <div class="hl-card mint"><div class="hl-top"><div class="hl-num">$100k</div><div class="bars down hl-vis"><i style="--h:100%;--i:0"></i><i style="--h:78%;--i:1"></i><i style="--h:55%;--i:2"></i><i style="--h:34%;--i:3"></i><i style="--h:18%;--i:4"></i></div></div><div class="hl-label">late fees prevented per month</div></div>
-          <div class="hl-card"><div class="hl-top"><div class="hl-num">9</div><div class="dots hl-vis"><i class="on"></i><i class="on"></i><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div></div><div class="hl-label">people on the team, up from 2</div></div>
-          <div class="hl-card"><div class="hl-num">15,000+</div><div class="hl-label">documents uploaded as they arrive</div><div class="bar"><span></span></div></div>
-          <div class="hl-card"><div class="hl-top"><div class="hl-num">1,238</div><div class="bars  hl-vis"><i style="--h:30%;--i:0"></i><i style="--h:46%;--i:1"></i><i style="--h:62%;--i:2"></i><i style="--h:82%;--i:3"></i><i style="--h:100%;--i:4"></i></div></div><div class="hl-label">community members, up from 826</div></div>
-        </div>
-
-        <!-- Card 1: Senior Role -->
-        <div class="bg-canvas text-ink p-8 md:p-10 rounded-lg mb-6 card-hover senior-card">
-          <div class="flex flex-col md:flex-row justify-between md:items-baseline mb-2">
-            <h3 class="font-display d-md text-ink m-0 flex items-center gap-3">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-muted"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
-              Darwin Homes
-            </h3>
-            <span class="senior-badge px-3 py-1 rounded-pill font-medium mt-4 md:mt-0 text-[13px] w-fit">Aug 2025 – Present</span>
-          </div>
-          <p class="text-lg text-body mb-1">Senior HOA Operations Specialist &ndash; Communications &amp; Workflow Automation</p>
-          <p class="text-sm text-muted mb-8 border-b border-hairline pb-6">via Virtual Staffing Solutions &middot; promoted from Operations Specialist within a year of joining</p>
-          <ul class="space-y-4 text-base leading-relaxed text-body">
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed SOPs and improved processes to handle prepayments for over 11,000 HOA-governed properties, preventing more than $100,000 per month in potential late fees through redesigned workflows and custom automation tools.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Architected a Google Apps Script data pipeline that bypasses IMPORTRANGE limits by partitioning assignee datasets and automatically collecting them every 30 minutes, giving the operations team real-time visibility.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Scaled departmental operations from a 2-person initiative to a 9-person team, increasing team output by 30% and mentoring 6 members into permanent roles.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Implemented data validation protocols that secure a minimum 95% data-entry accuracy rate and an initial check clearance rate above 90% on complex HOA financial data.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Automated HOA registrations by engineering an &ldquo;Auto-Pull&rdquo; UI, cutting manual data entry by more than 80% and streamlining property onboarding.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Scaled the email dispatch system to cover 9,000 properties within a 3-day turnaround, routinely working 3,000&ndash;4,000 active tickets and emails per cycle.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Personally handle 100+ Zendesk tickets every day, and retrieve and process documents for roughly 200 property addresses.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Built a Tampermonkey userscript suite that batch-processes pending HOA documentation follow-ups across hundreds of Zendesk tickets within minutes, with each email customized to the property&rsquo;s missing documents.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed a Shadow DOM &ldquo;Unified Tool Hub&rdquo; toolbar that injects multi-platform automation across internal web systems (see the toolkit below).</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Wrote AutoHotkey background file-watchers that detect newly downloaded PDFs in real time and enforce standardized naming conventions before filing, eliminating human naming and upload errors.</span></li>
-          </ul>
-        </div>
-
-        <!-- Custom automation toolkit (from the CV) -->
-        <div class="tk-head">
-          <h3 class="font-display d-sm text-ink">Custom automation toolkit</h3>
-          <p>Tools I designed and built to run HOA operations at scale.</p>
+        <div class="text-center mb-12 max-w-3xl mx-auto">
+          <h2 class="font-display d-lg text-ink mb-4">Custom Automation Toolkit</h2>
+          <p class="text-body leading-relaxed">Tools I designed and built to run HOA operations at scale.</p>
         </div>
         <div class="tk-grid">
           <article class="tk-card tk-wide" style="--c:#3b82f6">
@@ -465,6 +415,15 @@ hub.<span class="f">collect</span>(data);</pre>
           </article>
 
           <article class="tk-card" style="--c:#3b82f6">
+            <header><span class="tk-ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><div><h4>Microsoft Power Automate</h4><p>Local-side automation for everyday desktop work.</p></div></header>
+            <ul class="tk-points">
+              <li>Used for overall automation on the local machine</li>
+              <li>Runs file-upload flows similar to the Tampermonkey uploader</li>
+              <li>Works alongside the Tampermonkey and AutoHotkey tools</li>
+            </ul>
+          </article>
+
+          <article class="tk-card" style="--c:#3b82f6">
             <header><span class="tk-ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><div><h4>Google Apps Script systems</h4><p>Pipelines, dispatch and registration tooling.</p></div></header>
             <ul class="tk-points">
               <li>IMPORTRANGE-bypass pipeline syncing partitioned datasets every 30 minutes</li>
@@ -473,12 +432,68 @@ hub.<span class="f">collect</span>(data);</pre>
             </ul>
           </article>
 
-          <article class="tk-card" style="--c:#3b82f6">
+          <article class="tk-card tk-wide" style="--c:#3b82f6">
             <header><span class="tk-ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><div><h4>Scrapers &amp; operational scripts</h4><p>Purpose-built utilities for daily queue work.</p></div></header>
             <div class="tk-tags">
               <span>Zendesk Smart Auto-Merge XN Tickets</span><span>Zendesk Email Fetcher</span><span>Wide Net Scraper</span><span>Property Status Scraper</span><span>CINC Violation Document Previewer</span>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WORK EXPERIENCE SECTION -->
+    <section id="experience" data-stack style="z-index:4" class="stack-card py-24 bg-canvas">
+      <div class="side-deco" style="--ay:20%;--by:75%" aria-hidden="true">
+        <div class="deco-card deco-left" style="top:12%;--d:-2s">
+          <div class="card-head">SOP checklist</div>
+          <ul class="tick"><li>Prepayments</li><li>Validation</li><li>Auto-Pull</li></ul>
+        </div>
+
+        <div class="deco-card deco-right" style="top:34%;--d:-3s">
+          <div class="card-head"><span class="traffic"></span>pull.gs</div>
+<pre><span class="k">const</span> data = <span class="f">partition</span>(
+  assignees
+);
+hub.<span class="f">collect</span>(data);</pre>
+        </div>
+      </div>
+      <div class="max-w-5xl mx-auto px-6">
+        <h2 class="font-display d-lg text-ink text-center mb-16">
+          Work Experience
+        </h2>
+        
+        <!-- Highlights: shown wherever the floating side cards can't fit -->
+        <div class="hl-strip hl-row always" aria-label="Highlights">
+          <div class="hl-card mint"><div class="hl-top"><div class="hl-num">$100k</div><div class="bars down hl-vis"><i style="--h:100%;--i:0"></i><i style="--h:78%;--i:1"></i><i style="--h:55%;--i:2"></i><i style="--h:34%;--i:3"></i><i style="--h:18%;--i:4"></i></div></div><div class="hl-label">late fees prevented per month</div></div>
+          <div class="hl-card"><div class="hl-top"><div class="hl-num">9</div><div class="dots team hl-vis"><i class="on"></i><i class="on"></i><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div></div><div class="hl-label">people on the team, up from 2</div></div>
+          <div class="hl-card"><div class="hl-num">15,000+</div><div class="hl-label">documents uploaded as they arrive</div><div class="bar"><span></span></div></div>
+          <div class="hl-card"><div class="hl-top"><div class="hl-num">1,238</div><div class="bars  hl-vis"><i style="--h:30%;--i:0"></i><i style="--h:46%;--i:1"></i><i style="--h:62%;--i:2"></i><i style="--h:82%;--i:3"></i><i style="--h:100%;--i:4"></i></div></div><div class="hl-label">community members, up from 826</div></div>
+        </div>
+
+        <!-- Card 1: Senior Role -->
+        <div class="bg-canvas text-ink p-8 md:p-10 rounded-lg mb-6 card-hover senior-card">
+          <div class="flex flex-col md:flex-row justify-between md:items-baseline mb-2">
+            <h3 class="font-display d-md text-ink m-0 flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-muted"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              Darwin Homes
+            </h3>
+            <span class="senior-badge px-3 py-1 rounded-pill font-medium mt-4 md:mt-0 text-[13px] w-fit">Aug 2025 – Present</span>
+          </div>
+          <p class="text-lg text-body mb-1">Senior HOA Operations Specialist &ndash; Communications &amp; Workflow Automation</p>
+          <p class="text-sm text-muted mb-8 border-b border-hairline pb-6">via Virtual Staffing Solutions &middot; promoted from Operations Specialist within a year of joining</p>
+          <ul class="space-y-4 text-base leading-relaxed text-body">
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed SOPs and improved processes to handle prepayments for over 11,000 HOA-governed properties, preventing more than $100,000 per month in potential late fees through redesigned workflows and custom automation tools.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Architected a Google Apps Script data pipeline that bypasses IMPORTRANGE limits by partitioning assignee datasets and automatically collecting them every 30 minutes, giving the operations team real-time visibility.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Scaled departmental operations from a 2-person initiative to a 9-person team, increasing team output by 30% and mentoring 6 members into permanent roles.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Implemented data validation protocols that secure a minimum 95% data-entry accuracy rate and an initial check clearance rate above 90% on complex HOA financial data.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Automated HOA registrations by engineering an &ldquo;Auto-Pull&rdquo; UI, cutting manual data entry by more than 80% and streamlining property onboarding.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Scaled the email dispatch system to cover 9,000 properties within a 3-day turnaround, routinely working 3,000&ndash;4,000 active tickets and emails per cycle.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Personally handle 100+ Zendesk tickets every day, and retrieve and process documents for roughly 200 property addresses.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Built a Tampermonkey userscript suite that batch-processes pending HOA documentation follow-ups across hundreds of Zendesk tickets within minutes, with each email customized to the property&rsquo;s missing documents.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed a Shadow DOM &ldquo;Unified Tool Hub&rdquo; toolbar that injects multi-platform automation across internal web systems (see the toolkit above).</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#10b981" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Wrote AutoHotkey background file-watchers that detect newly downloaded PDFs in real time and enforce standardized naming conventions before filing, eliminating human naming and upload errors.</span></li>
+          </ul>
         </div>
 
         <!-- Card 2: Operations Specialist Role -->
@@ -546,8 +561,8 @@ hub.<span class="f">collect</span>(data);</pre>
       </div>
     </section>
 
-    <!-- 4. SKILLS & ARSENAL SECTION -->
-    <section id="skills" data-stack style="z-index:4" class="stack-card py-24 bg-surface-soft">
+    <!-- 5. SKILLS & ARSENAL SECTION -->
+    <section id="skills" data-stack style="z-index:5" class="stack-card py-24 bg-surface-soft">
       <div class="side-deco" style="--ay:60%;--by:25%" aria-hidden="true">
         <div class="deco-card deco-left" style="top:26%;--d:-3s">
           <div class="card-head">Data flow</div>
@@ -613,6 +628,7 @@ hub.<span class="f">collect</span>(data);</pre>
               <div class="flex flex-wrap gap-2" style="--pc:#3b82f6">
                 <span class="skill-pill">Tampermonkey</span>
                 <span class="skill-pill">AutoHotkey</span>
+                <span class="skill-pill">Microsoft Power Automate</span>
                 <span class="skill-pill">Shadow DOM</span>
                 <span class="skill-pill">DOM Manipulation</span>
                 <span class="skill-pill">IndexedDB</span>
@@ -697,8 +713,8 @@ hub.<span class="f">collect</span>(data);</pre>
       </div>
     </section>
 
-    <!-- 5. EDUCATION & INTERESTS SECTION -->
-    <section id="education" data-stack style="z-index:5" class="stack-card pt-24 bg-canvas">
+    <!-- 6. EDUCATION & INTERESTS SECTION -->
+    <section id="education" data-stack style="z-index:6" class="stack-card pt-24 bg-canvas">
       <div class="side-deco" style="--ay:25%;--by:65%" aria-hidden="true">
         <div class="deco-card deco-left" style="top:10%;--d:-2s">
           <div class="card-head">Timeline</div>
@@ -2023,6 +2039,11 @@ hub.<span class="f">collect</span>(data);</pre>
         font: 600 11.5px/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
         background: #f5f5f5; color: #374151; border: 1px solid #e5e7eb;
       }
+
+      /* Team card: 9 people in two compact rows, same height as the other highlight graphics */
+      .hl-card .dots.team.hl-vis { width: 78px; gap: 3px; justify-content: flex-start; align-content: flex-end; }
+      .hl-card .dots.team i { width: 14px; height: 14px; }
+      .hl-card .dots.team + * { margin: 0; }
     </style>
 
     <script>
