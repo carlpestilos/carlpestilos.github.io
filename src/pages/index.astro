@@ -11,7 +11,13 @@ const profilePhoto = "/profile.jpg";
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Carl Pestilos - Portfolio</title>
+    <title>Carl Pestilos - HOA Operations &amp; Workflow Automation</title>
+    <meta name="description" content="Carl Pestilos: Senior HOA Operations Specialist and Workflow Automation Engineer. Custom Google Apps Script, Tampermonkey and AutoHotkey tooling across 11,000+ managed properties." />
+    <meta name="theme-color" content="#111111" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -68,16 +74,43 @@ const profilePhoto = "/profile.jpg";
           <div class="meta">every 30 min</div>
         </div>
       </div>
-      <div class="max-w-5xl w-full mx-auto z-10 relative grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-16 animate-fade-up">
+      <div class="hero-grid max-w-5xl w-full mx-auto z-10 relative mb-16 animate-fade-up">
 
-        <!-- Text -->
-        <div class="lg:col-span-7 order-2 lg:order-1">
-          <h1 class="font-display d-xl text-ink mb-4">Carl Pestilos</h1>
-          <p class="text-lg md:text-[22px] font-semibold text-ink mb-6 leading-snug" style="letter-spacing:-0.3px;">Senior Operations Specialist | Workflow Automation</p>
+        <!-- Name + titles: stays on the SAME ROW as the photo on phones and tablets -->
+        <div class="hero-head">
+          <h1 class="font-display d-xl text-ink mb-3">Carl Pestilos</h1>
+          <p class="hero-role">Senior HOA Operations Specialist</p>
+          <p class="hero-role-sub">Workflow Automation Engineer <span aria-hidden="true">&middot;</span> Process Architect</p>
+        </div>
 
-          <p class="text-base text-body max-w-xl mb-10 leading-relaxed">
-            Detail-oriented professional specializing in optimizing financial operations for Homeowners Associations (HOAs) and automating complex workflows. Proven track record of mitigating collection fees, liens, and legal actions while preventing significant monthly late fees for clients.
+        <!-- ============ PROFILE PICTURE (edit `profilePhoto` at the top of this file) ============ -->
+        <div class="hero-photo">
+          <div class="avatar">
+            <div class="avatar-inner">
+              <!-- Fallback initials, visible only if the image is missing -->
+              <span class="font-display text-ink select-none avatar-fallback">CP</span>
+              <img
+                src={profilePhoto}
+                alt="Portrait of Carl Pestilos"
+                class="absolute inset-0 w-full h-full object-cover"
+                onerror="this.style.display='none'"
+              />
+            </div>
+          </div>
+        </div>
+        <!-- ============ END PROFILE PICTURE ============ -->
+
+        <div class="hero-body">
+          <p class="text-base text-body max-w-xl mb-5 leading-relaxed">
+            Operations specialist who pairs deep HOA and property-management expertise (high-volume ticket management, compliance workflows and stakeholder communications) with hands-on automation engineering. My custom tooling, from Google Apps Script data pipelines to Tampermonkey browser automation and AutoHotkey file-watchers, has eliminated thousands of hours of manual work across 11,000+ managed properties while protecting clients from collection fees, liens and late fees.
           </p>
+
+          <div class="hero-chips">
+            <span style="--c:#8b5cf6">2+ yrs HOA operations</span>
+            <span style="--c:#3b82f6">4+ yrs community operations</span>
+            <span style="--c:#10b981">11,000+ properties</span>
+            <span style="--c:#ec4899">Promoted to Senior in 1 year</span>
+          </div>
 
           <div class="flex flex-col sm:flex-row gap-3">
             <a href="mailto:carlpestilos2@gmail.com" class="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-md bg-primary text-on-primary text-sm font-semibold hover:bg-primary-active active:bg-primary-active transition-colors">
@@ -90,21 +123,6 @@ const profilePhoto = "/profile.jpg";
             </a>
           </div>
         </div>
-
-        <!-- ============ PROFILE PICTURE (edit `profilePhoto` at the top of this file) ============ -->
-        <div class="lg:col-span-5 order-1 lg:order-2 flex justify-start lg:justify-end">
-          <div class="relative w-32 h-32 sm:w-40 sm:h-40 lg:w-72 lg:h-72 rounded-full overflow-hidden border border-hairline bg-surface-card flex items-center justify-center">
-            <!-- Fallback initials, visible only if the image is missing -->
-            <span class="font-display text-4xl lg:text-7xl text-ink select-none">CP</span>
-            <img
-              src={profilePhoto}
-              alt="Portrait of Carl Pestilos"
-              class="absolute inset-0 w-full h-full object-cover"
-              onerror="this.style.display='none'"
-            />
-          </div>
-        </div>
-        <!-- ============ END PROFILE PICTURE ============ -->
 
       </div>
 
@@ -119,48 +137,51 @@ const profilePhoto = "/profile.jpg";
               <span class="truncate">workflow_automation_pipeline.gs</span>
             </span>
          </div>
-         
-         <div class="bg-canvas flex-grow flex flex-col items-center justify-center p-5 md:p-16 text-center">
-           <div class="flex flex-col md:flex-row items-center gap-4 md:gap-0 w-full max-w-4xl relative z-10">
-             <!-- Phone-only vertical connector (the desktop version is the horizontal line below) -->
-             <div class="flow-v md:hidden -z-10" aria-hidden="true"></div>
-             <div class="bg-surface-card p-5 md:p-6 rounded-lg flex-1 w-full md:w-auto z-10">
-               <div class="w-10 h-10 md:w-12 md:h-12 bg-canvas text-ink rounded-full flex items-center justify-center mb-3 md:mb-4 mx-auto border border-hairline">
-                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-               </div>
-               <h4 class="font-semibold text-ink mb-1">Raw HOA Data</h4>
-               <p class="text-[13px] text-muted">11,000+ Properties</p>
-             </div>
 
-             <div class="flex flex-col items-center flex-1 w-full md:w-auto z-0 md:-mx-4 my-0">
-               <div class="hidden md:block h-1 w-full bg-primary/20 absolute top-1/2 -translate-y-1/2 left-0 right-0 -z-10"></div>
-               <span class="md:hidden flex items-center justify-center w-6 h-6 rounded-full bg-surface-card text-ink mb-2" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-               <div class="bg-primary text-on-primary px-5 py-2.5 rounded-pill text-sm font-semibold shadow-soft whitespace-nowrap z-10 flex items-center gap-2">
-                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-                 Apps Script Pipeline
-               </div>
-               <p class="text-[11px] font-mono text-muted mt-3 md:mt-4 bg-surface-card px-3 py-1.5 rounded-md block border border-hairline">bypass_importrange()</p>
-               <span class="md:hidden flex items-center justify-center w-6 h-6 rounded-full bg-surface-card text-ink mt-2" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-             </div>
-
-             <div class="bg-surface-card p-5 md:p-6 rounded-lg flex-1 w-full md:w-auto z-10">
-               <div class="w-10 h-10 md:w-12 md:h-12 bg-primary text-on-primary rounded-full flex items-center justify-center mb-3 md:mb-4 mx-auto">
-                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
-               </div>
-               <h4 class="font-semibold text-ink mb-1">Central Hub</h4>
-               <p class="text-[13px] text-muted">Auto-Synced Every 30m</p>
-             </div>
-           </div>
-
-           <div class="flex flex-col md:flex-row gap-5 md:gap-16 mt-8 md:mt-12 pt-6 md:pt-8 border-t border-hairline w-full justify-center">
-              <div class="text-center">
-                <span class="block font-display d-md text-ink mb-1">$100k</span>
-                <span class="text-[13px] text-muted font-medium">Monthly Fees Prevented</span>
-              </div>
-              <div class="text-center md:border-l md:border-hairline md:pl-16">
-                <span class="block font-display d-md text-ink mb-1">80%</span>
-                <span class="text-[13px] text-muted font-medium">Manual Entry Reduced</span>
-              </div>
+         <div class="wf bg-canvas">
+           <p class="wf-code" aria-hidden="true"><span class="c">//</span> raw HOA data in, <span class="g">compliant properties out</span>, no copy-paste in between</p>
+           <ol class="wf-flow" aria-label="How raw HOA data becomes a compliant, fee-free property">
+        <li class="wf-step" style="--c:#8b5cf6;--n:#3b82f6;--i:0">
+          <span class="wf-node"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span>
+          <h4>HOA data in</h4>
+          <p>11,000+ properties</p>
+          <code>source()</code>
+          <span class="wf-link" aria-hidden="true"></span>
+        </li>
+        <li class="wf-step" style="--c:#3b82f6;--n:#fb923c;--i:1">
+          <span class="wf-node"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M12 22v-8.3a4 4 0 0 0-1.17-2.83L3 3"/><path d="m15 9 6-6"/></svg></span>
+          <h4>Partitioned</h4>
+          <p>Split by assignee</p>
+          <code>partition()</code>
+          <span class="wf-link" aria-hidden="true"></span>
+        </li>
+        <li class="wf-step" style="--c:#fb923c;--n:#ec4899;--i:2">
+          <span class="wf-node"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span>
+          <h4>Apps Script sync</h4>
+          <p>Runs every 30 minutes</p>
+          <code>bypass_importrange()</code>
+          <span class="wf-link" aria-hidden="true"></span>
+        </li>
+        <li class="wf-step" style="--c:#ec4899;--n:#10b981;--i:3">
+          <span class="wf-node"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg></span>
+          <h4>Central hub</h4>
+          <p>One live master view</p>
+          <code>hub.write()</code>
+          <span class="wf-link" aria-hidden="true"></span>
+        </li>
+        <li class="wf-step" style="--c:#10b981;--n:#10b981;--i:4">
+          <span class="wf-node"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h4>Compliant</h4>
+          <p>No late fees or liens</p>
+          <code>// $100k/mo saved</code>
+          
+        </li>
+           </ol>
+           <div class="wf-stats">
+        <div class="wf-stat" style="--c:#10b981"><b>$100k+</b><span>late fees prevented per month</span></div>
+        <div class="wf-stat" style="--c:#8b5cf6"><b>80%</b><span>less manual data entry</span></div>
+        <div class="wf-stat" style="--c:#3b82f6"><b>80h &rarr; 20m</b><span>email dispatch per cycle</span></div>
+        <div class="wf-stat" style="--c:#fb923c"><b>11,000+</b><span>properties in one live view</span></div>
            </div>
          </div>
       </div>
@@ -194,7 +215,7 @@ const profilePhoto = "/profile.jpg";
             <span class="node" aria-hidden="true">1</span>
             <div class="stage-text">
               <h3>Requests go out in minutes</h3>
-              <p>Requests to HOAs and management companies no longer go out one email at a time. A custom mail merge sends individualized emails in about 20 minutes, a job that used to take over 80 hours. Phone calls and mailed requests cover the rest.</p>
+              <p>Requests to HOAs and management companies no longer go out one email at a time. A custom mail merge sends individualized emails in about 20 minutes, a job that used to take over 80 hours. Phone calls and mailed requests cover the rest. Capacity now reaches 9,000 properties inside a 3-day turnaround, and a Tampermonkey suite batch-processes pending documentation follow-ups across hundreds of Zendesk tickets in minutes.</p>
               <span class="stat">80+ hrs → 20 min</span>
             </div>
             <div class="stage-visual">
@@ -288,12 +309,12 @@ const profilePhoto = "/profile.jpg";
             <span class="node" aria-hidden="true">5</span>
             <div class="stage-text">
               <h3>Consistent file names, built in</h3>
-              <p>A tool I built renames each document the same way, every time. That consistency is what makes the next step possible: files can be uploaded without anyone sorting or checking them by hand.</p>
+              <p>An AutoHotkey file-watcher I built spots each newly downloaded PDF in real time and opens a quick dialog that enforces the standard naming convention before filing. That consistency removes naming and upload errors, and it is what makes the next step possible: files can be uploaded without anyone sorting or checking them by hand.</p>
               <span class="stat">Same naming, every file</span>
             </div>
             <div class="stage-visual">
               <div class="vis">
-                <div class="vis-head">Renaming tool</div>
+                <div class="vis-head">AutoHotkey watcher</div>
                 <ul class="files">
                   <li style="--i:0"><span class="old">scan0042.pdf</span><span class="new">1042_Statement_2026-10.pdf</span></li>
                   <li style="--i:1"><span class="old">Document (3).pdf</span><span class="new">1042_Invoice_2026-10.pdf</span></li>
@@ -375,10 +396,10 @@ hub.<span class="f">collect</span>(data);</pre>
         
         <!-- Highlights: shown wherever the floating side cards can't fit -->
         <div class="hl-strip hl-row always" aria-label="Highlights">
-          <div class="hl-card"><div class="hl-top"><div class="hl-num">$100k</div><div class="bars down hl-vis"><i style="--h:100%;--i:0"></i><i style="--h:78%;--i:1"></i><i style="--h:55%;--i:2"></i><i style="--h:34%;--i:3"></i><i style="--h:18%;--i:4"></i></div></div><div class="hl-label">late fees prevented per month</div></div>
-          <div class="hl-card"><div class="hl-top"><div class="hl-num">9</div><div class="dots hl-vis"><i class="on"></i><i class="on"></i><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div></div><div class="hl-label">person team, up from 2</div></div>
-          <div class="hl-card"><div class="hl-num">15,000+</div><div class="hl-label">documents uploaded as they arrive</div><div class="bar"><span></span></div></div>
-          <div class="hl-card"><div class="hl-top"><div class="hl-num">1,238</div><div class="bars  hl-vis"><i style="--h:30%;--i:0"></i><i style="--h:46%;--i:1"></i><i style="--h:62%;--i:2"></i><i style="--h:82%;--i:3"></i><i style="--h:100%;--i:4"></i></div></div><div class="hl-label">community members, up from 826</div></div>
+          <div class="hl-card mint"><div class="hl-top"><div class="hl-num">$100k</div><div class="bars down hl-vis"><i style="--h:100%;--i:0"></i><i style="--h:78%;--i:1"></i><i style="--h:55%;--i:2"></i><i style="--h:34%;--i:3"></i><i style="--h:18%;--i:4"></i></div></div><div class="hl-label">late fees prevented per month</div></div>
+          <div class="hl-card blue"><div class="hl-top"><div class="hl-num">9</div><div class="dots hl-vis"><i class="on"></i><i class="on"></i><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div></div><div class="hl-label">person team, up from 2</div></div>
+          <div class="hl-card amber"><div class="hl-num">15,000+</div><div class="hl-label">documents uploaded as they arrive</div><div class="bar"><span></span></div></div>
+          <div class="hl-card pink"><div class="hl-top"><div class="hl-num">1,238</div><div class="bars  hl-vis"><i style="--h:30%;--i:0"></i><i style="--h:46%;--i:1"></i><i style="--h:62%;--i:2"></i><i style="--h:82%;--i:3"></i><i style="--h:100%;--i:4"></i></div></div><div class="hl-label">community members, up from 826</div></div>
         </div>
 
         <!-- Card 1: Senior Role -->
@@ -390,18 +411,78 @@ hub.<span class="f">collect</span>(data);</pre>
             </h3>
             <span class="bg-surface-dark-elevated px-3 py-1 rounded-pill text-on-dark font-medium mt-4 md:mt-0 text-[13px] w-fit">Aug 2025 – Present</span>
           </div>
-          <p class="text-lg text-on-dark-soft mb-8 border-b border-white/10 pb-6">Senior Operations Specialist - HOA</p>
+          <p class="text-lg text-on-dark-soft mb-1">Senior HOA Operations Specialist &ndash; Communications &amp; Workflow Automation</p>
+          <p class="text-sm mb-8 border-b border-white/10 pb-6" style="color:#a1a1aa">via Virtual Staffing Solutions &middot; promoted from Operations Specialist within a year of joining</p>
           <ul class="space-y-4 text-base leading-relaxed text-on-dark">
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-on-dark" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed SOPs and improved processes to process prepayments for over 11,000 HOA-governed properties, preventing $100,000/month in potential late fees.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-on-dark" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Architected a data pipeline via Google Apps Script to bypass IMPORTRANGE limits, partitioning assignee datasets and auto-collecting every 30 mins.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-on-dark" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Scaled departmental operations from a 2-person initiative to a 9-person team, increasing team output by 30% and mentoring 6 members into permanent roles.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-on-dark" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Implemented data validation protocols securing a minimum 95% data entry accuracy rate and an initial check clearance rate of over 90% on complex HOA financial data.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-on-dark" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Automated HOA registrations by engineering an "Auto-Pull" UI, cutting manual data entry by over 80%.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed SOPs and improved processes to handle prepayments for over 11,000 HOA-governed properties, preventing $100,000+/month in potential late fees through redesigned workflows and custom automation tools.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Architected a Google Apps Script data pipeline that bypasses IMPORTRANGE limits, partitioning assignee datasets and auto-collecting them every 30 minutes for real-time visibility across the operations team.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Scaled departmental operations from a 2-person initiative to a 9-person team, increasing team output by 30% and mentoring 6 members into permanent roles.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Implemented data validation protocols securing a minimum 95% data entry accuracy rate and an initial check clearance rate of over 90% on complex HOA financial data.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Automated HOA registrations by engineering an &ldquo;Auto-Pull&rdquo; UI, cutting manual data entry by over 80% and streamlining property onboarding.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Scaled the email dispatch system to cover 9,000 properties within a 3-day turnaround, routinely working 3,000&ndash;4,000 active tickets and emails per cycle.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Personally handle 100+ Zendesk tickets and retrieve and process documents for roughly 200 property addresses every day.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Built a Tampermonkey userscript suite that batch-processes pending HOA documentation follow-ups across hundreds of Zendesk tickets within minutes, with each email customized to the property&rsquo;s missing documents.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed a Shadow DOM &ldquo;Unified Tool Hub&rdquo; toolbar that injects multi-platform automation across internal web systems (see the toolkit below).</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#34d399" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Wrote AutoHotkey background file-watchers that detect newly downloaded PDFs in real time and enforce standardized naming conventions before filing, eliminating human naming and upload errors.</span></li>
           </ul>
         </div>
 
+        <!-- Custom automation toolkit (from the CV) -->
+        <div class="tk-head">
+          <h3 class="font-display d-sm text-ink">Custom automation toolkit</h3>
+          <p>Tools I designed and built to run HOA operations at scale.</p>
+        </div>
+        <div class="tk-grid">
+          <article class="tk-card tk-wide" style="--c:#8b5cf6">
+            <header><span class="tk-ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></span><div><h4>Unified Tool Hub</h4><p>A Shadow DOM toolbar that injects multi-platform automation across internal web systems.</p></div></header>
+            <ul class="tk-list">
+              <li><b>Origin Document Auto-Uploader &amp; Form Filler</b><span>Automated file ingestion into Darwin&rsquo;s CRM via IndexedDB batch queues, drop-event dispatching, brand switching (Darwin/Adoor) and auto-mapped form metadata.</span></li>
+              <li><b>Zendesk Requester &amp; CC Replacement</b><span>Hooks into Zendesk REST APIs and DOM inputs to wipe and replace requesters and bulk CC lists from clipboard strings.</span></li>
+              <li><b>Bulk Resend Replies</b><span>Automated batch dispatch for high-volume customer communications through Zendesk ticket APIs.</span></li>
+              <li><b>CINC Address Autofill</b><span>Parses pasted US street addresses with regex and maps them across CRM inputs.</span></li>
+              <li><b>QR Scanner &amp; Utility Tools</b><span>Built-in image QR decoder (jsQR), unique password generator with history caching, and local/session storage clearing.</span></li>
+            </ul>
+            <div class="tk-tags"><span>Shadow DOM</span><span>IndexedDB</span><span>REST APIs</span><span>Regex</span><span>jsQR</span></div>
+          </article>
+
+          <article class="tk-card" style="--c:#3b82f6">
+            <header><span class="tk-ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h3"/></svg></span><div><h4>Zendesk follow-up suite</h4><p>Tampermonkey userscripts for pending HOA documentation.</p></div></header>
+            <ul class="tk-points">
+              <li>Batch-processes follow-ups across hundreds of tickets within minutes</li>
+              <li>Customizes each email to the property&rsquo;s missing documents</li>
+              <li>Merges multi-property tickets for the same HOA, eliminating vendor redundancy</li>
+              <li>Flags tickets with incoming responses for same-day triage</li>
+            </ul>
+          </article>
+
+          <article class="tk-card" style="--c:#10b981">
+            <header><span class="tk-ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M7 15h10"/></svg></span><div><h4>AutoHotkey file-watchers</h4><p>Desktop automation for document filing.</p></div></header>
+            <ul class="tk-points">
+              <li>Detects newly downloaded PDFs in real time</li>
+              <li>Launches an interactive GUI dialog to enforce standardized naming before filing</li>
+              <li>Eliminates human naming and upload errors</li>
+            </ul>
+          </article>
+
+          <article class="tk-card" style="--c:#ec4899">
+            <header><span class="tk-ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><div><h4>Google Apps Script systems</h4><p>Pipelines, dispatch and registration tooling.</p></div></header>
+            <ul class="tk-points">
+              <li>IMPORTRANGE-bypass pipeline syncing partitioned datasets every 30 minutes</li>
+              <li>Mail merge: thousands of customized emails in 20 minutes instead of 80 hours</li>
+              <li>&ldquo;Auto-Pull&rdquo; registration UI cutting manual entry by 80%</li>
+            </ul>
+          </article>
+
+          <article class="tk-card" style="--c:#fb923c">
+            <header><span class="tk-ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><div><h4>Scrapers &amp; operational scripts</h4><p>Purpose-built utilities for daily queue work.</p></div></header>
+            <div class="tk-tags">
+              <span>Zendesk Smart Auto-Merge XN Tickets</span><span>Zendesk Email Fetcher</span><span>Wide Net Scraper</span><span>Property Status Scraper</span><span>CINC Violation Document Previewer</span>
+            </div>
+          </article>
+        </div>
+
         <!-- Card 2: Operations Specialist Role -->
-        <div class="bg-surface-card text-ink p-8 md:p-10 rounded-lg mb-6 card-hover">
+        <div class="bg-surface-card text-ink p-8 md:p-10 rounded-lg mb-6 card-hover" style="border-top:3px solid #3b82f6">
           <div class="flex flex-col md:flex-row justify-between md:items-baseline mb-2">
             <h3 class="font-display d-md text-ink m-0 flex items-center gap-3">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-muted"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
@@ -411,16 +492,16 @@ hub.<span class="f">collect</span>(data);</pre>
           </div>
           <p class="text-lg text-body mb-8 border-b border-hairline pb-6">Operations Specialist - HOA</p>
           <ul class="space-y-4 text-base leading-relaxed">
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-ink" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed a custom Mail Merge system via Google Apps Script, dispatching thousands of individualized emails in 20 minutes (previously 80+ hours).</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-ink" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Managed the lifecycle of sensitive financial records by uploading 15,000+ critical HOA documents, each within about 5 seconds of arrival, directly mitigating collection fees and liens.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-ink" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Acted as primary point of escalation for complex account discrepancies to aggressively expedite the resolution of billing disputes.</span></li>
-            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0 text-ink" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Proactively engaged with HOAs via email and phone, maintaining meticulous records in the Communication Sheet to ensure accuracy.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#3b82f6" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Developed a custom Mail Merge system via Google Apps Script, dispatching thousands of individualized emails in 20 minutes (previously 80+ hours).</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#3b82f6" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Managed the lifecycle of sensitive financial records by uploading 15,000+ critical HOA documents, each within about 5 seconds of arrival, directly mitigating collection fees and liens.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#3b82f6" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Acted as primary point of escalation for complex account discrepancies to aggressively expedite the resolution of billing disputes.</span></li>
+            <li class="flex items-start gap-3"><svg class="mt-1 flex-shrink-0" style="color:#3b82f6" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Proactively engaged with HOAs via email and phone, maintaining meticulous records in the Communication Sheet to ensure accuracy.</span></li>
           </ul>
         </div>
 
         <!-- Moonton Roles Grid -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="bg-surface-card p-8 rounded-lg card-hover flex flex-col">
+          <div class="bg-surface-card p-8 rounded-lg card-hover flex flex-col exp-card" style="border-top:3px solid #8b5cf6;--ac:#8b5cf6">
             <h3 class="text-[22px] font-semibold text-ink mb-1 flex items-center gap-2" style="letter-spacing:-0.3px;">
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2" ry="2"></rect><path d="M6 12h4"></path><path d="M8 10v4"></path><path d="M15 13h.01"></path><path d="M18 11h.01"></path></svg>
               Moonton
@@ -428,13 +509,14 @@ hub.<span class="f">collect</span>(data);</pre>
             <p class="font-semibold text-ink text-base mb-1">Area Admin (Visayas)</p>
             <p class="text-sm text-muted mb-4 pb-4 border-b border-hairline">Jan 2022 – Mar 2025</p>
             <ul class="list-disc pl-4 text-sm space-y-2 text-body">
-              <li>Programmed custom automation scripts eliminating 6 hours of weekly manual data entry.</li>
-              <li>Supervised and mentored moderators for large-scale user base initiatives.</li>
-              <li>Directed positive user engagement in high-traffic digital spaces.</li>
+              <li>Programmed custom Google Apps Script automation that eliminated 6 hours of weekly manual data entry and sped up departmental processing by 3 business days per month.</li>
+              <li>Supervised and mentored a regional team of moderators across high-traffic digital communities in the Visayas.</li>
+              <li>Executed large-scale community initiatives and enforced operational guidelines across Discord, Facebook and Telegram.</li>
+              <li>Built custom data pipelines, automated reporting tools, and event and data logging systems with Google Apps Script.</li>
             </ul>
           </div>
 
-          <div class="bg-surface-card p-8 rounded-lg card-hover flex flex-col">
+          <div class="bg-surface-card p-8 rounded-lg card-hover flex flex-col exp-card" style="border-top:3px solid #3b82f6;--ac:#3b82f6">
             <h3 class="text-[22px] font-semibold text-ink mb-1 flex items-center gap-2" style="letter-spacing:-0.3px;">
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2" ry="2"></rect><path d="M6 12h4"></path><path d="M8 10v4"></path><path d="M15 13h.01"></path><path d="M18 11h.01"></path></svg>
               Moonton
@@ -442,12 +524,13 @@ hub.<span class="f">collect</span>(data);</pre>
             <p class="font-semibold text-ink text-base mb-1">Moderator (Leyte)</p>
             <p class="text-sm text-muted mb-4 pb-4 border-b border-hairline">Feb 2021 – Jan 2022</p>
             <ul class="list-disc pl-4 text-sm space-y-2 text-body">
-              <li>Managed guidelines to maintain a safe environment for thousands of members.</li>
-              <li>Supervised 12 monthly digital events, growing active user base from 826 to 1238 members in a month.</li>
+              <li>Enforced community guidelines to maintain a safe environment for thousands of members in high-traffic digital spaces.</li>
+              <li>Supervised 12 monthly digital events, growing the active user base from 826 to 1,238 members in a month (+50%).</li>
+              <li>Coordinated community events and produced visual content with Adobe Creative Suite and Google Workspace.</li>
             </ul>
           </div>
 
-          <div class="bg-surface-card p-8 rounded-lg card-hover flex flex-col">
+          <div class="bg-surface-card p-8 rounded-lg card-hover flex flex-col exp-card" style="border-top:3px solid #10b981;--ac:#10b981">
             <h3 class="text-[22px] font-semibold text-ink mb-1 flex items-center gap-2" style="letter-spacing:-0.3px;">
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2" ry="2"></rect><path d="M6 12h4"></path><path d="M8 10v4"></path><path d="M15 13h.01"></path><path d="M18 11h.01"></path></svg>
               Moonton
@@ -455,7 +538,7 @@ hub.<span class="f">collect</span>(data);</pre>
             <p class="font-semibold text-ink text-base mb-1">Student Leader</p>
             <p class="text-sm text-muted mb-4 pb-4 border-b border-hairline">Sep 2020 – Feb 2021</p>
             <ul class="list-disc pl-4 text-sm space-y-2 text-body">
-              <li>Developed automated workflow tools to coordinate volunteers, reducing setup time by 2 hours.</li>
+              <li>Built workflow automation tools for a volunteer team of 2, saving 2 hours of project setup per cycle.</li>
               <li>Facilitated community-building initiatives and events for local gaming interests.</li>
             </ul>
           </div>
@@ -500,35 +583,66 @@ hub.<span class="f">collect</span>(data);</pre>
         <div class="hl-strip odd always" aria-label="Highlights">
           <div class="hl-card"><div class="hl-top"><div class="hl-num">95%</div><svg class="prog-ring hl-vis" viewBox="0 0 36 36" aria-hidden="true"><circle class="rg-bg" cx="18" cy="18" r="15"/><circle class="rg-fg" cx="18" cy="18" r="15" pathLength="100" style="--o:5"/></svg></div><div class="hl-label">minimum data entry accuracy</div><div class="bar"><span class="to" style="--w:.95"></span></div></div>
           <div class="hl-card mint"><div class="hl-top"><div class="hl-num">90%+</div><svg class="prog-ring hl-vis" viewBox="0 0 36 36" aria-hidden="true"><circle class="rg-bg" cx="18" cy="18" r="15"/><circle class="rg-fg" cx="18" cy="18" r="15" pathLength="100" style="--o:10"/></svg></div><div class="hl-label">initial check clearance rate</div><div class="bar"><span class="to" style="--w:.9"></span></div></div>
-          <div class="hl-card"><div class="hl-top"><div class="hl-num">6</div><div class="dots tally hl-vis"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i></div></div><div class="hl-label">members mentored into permanent roles</div></div>
+          <div class="hl-card pink"><div class="hl-top"><div class="hl-num">6</div><div class="dots tally hl-vis"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i></div></div><div class="hl-label">members mentored into permanent roles</div></div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12 bg-canvas p-8 md:p-12 rounded-lg border border-hairline">
           <!-- Tech Skills -->
           <div>
             <h3 class="text-base font-semibold text-ink mb-6 flex items-center gap-2">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-              Technical & Automation
+              <span style="color:#8b5cf6;display:inline-flex"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></span>
+              Technical &amp; Automation
             </h3>
-            
+
             <div class="mb-8">
-              <p class="text-sm font-medium text-muted mb-3">Scripting & Architecture</p>
-              <div class="flex flex-wrap gap-2">
+              <p class="text-sm font-medium mb-3" style="color:#8b5cf6"><span class="sk-dot" style="background:#8b5cf6"></span>Scripting &amp; Architecture</p>
+              <div class="flex flex-wrap gap-2" style="--pc:#8b5cf6">
                 <span class="skill-pill">Google Apps Script</span>
+                <span class="skill-pill">JavaScript</span>
                 <span class="skill-pill">Workflow Automation</span>
+                <span class="skill-pill">Data Pipeline Architecture &amp; ETL</span>
                 <span class="skill-pill">Data Partitioning</span>
                 <span class="skill-pill">Spreadsheet Optimization</span>
                 <span class="skill-pill">Data Validation Protocols</span>
+                <span class="skill-pill">Low-Code / Vibe Coding</span>
               </div>
             </div>
-            
-            <div>
-              <p class="text-sm font-medium text-muted mb-3">Tools</p>
-              <div class="flex flex-wrap gap-2">
+
+            <div class="mb-8">
+              <p class="text-sm font-medium mb-3" style="color:#3b82f6"><span class="sk-dot" style="background:#3b82f6"></span>Browser &amp; Desktop Automation</p>
+              <div class="flex flex-wrap gap-2" style="--pc:#3b82f6">
+                <span class="skill-pill">Tampermonkey</span>
+                <span class="skill-pill">AutoHotkey</span>
+                <span class="skill-pill">Shadow DOM</span>
+                <span class="skill-pill">DOM Manipulation</span>
+                <span class="skill-pill">IndexedDB</span>
+                <span class="skill-pill">REST APIs</span>
+                <span class="skill-pill">Regex</span>
+                <span class="skill-pill">File-System Watchers</span>
+                <span class="skill-pill">GUI Scripting</span>
+              </div>
+            </div>
+
+            <div class="mb-8">
+              <p class="text-sm font-medium mb-3" style="color:#14b8a6"><span class="sk-dot" style="background:#14b8a6"></span>Data &amp; BI</p>
+              <div class="flex flex-wrap gap-2" style="--pc:#14b8a6">
+                <span class="skill-pill">Sigma Computing</span>
+                <span class="skill-pill">Google Sheets (advanced formulas)</span>
+                <span class="skill-pill">IMPORTRANGE Pipelines</span>
+              </div>
+            </div>
+
+            <div class="">
+              <p class="text-sm font-medium mb-3" style="color:#fb923c"><span class="sk-dot" style="background:#fb923c"></span>Tools &amp; Platforms</p>
+              <div class="flex flex-wrap gap-2" style="--pc:#fb923c">
                 <span class="skill-pill">Google Workspace</span>
                 <span class="skill-pill">Zendesk</span>
-                <span class="skill-pill">Adobe Creative Suite</span>
+                <span class="skill-pill">Ujet (cloud contact center)</span>
+                <span class="skill-pill">Origin CRM (Darwin Homes)</span>
+                <span class="skill-pill">CINC</span>
+                <span class="skill-pill">Slack</span>
                 <span class="skill-pill">Microsoft Office</span>
+                <span class="skill-pill">Adobe Photoshop &amp; Illustrator</span>
               </div>
             </div>
           </div>
@@ -536,28 +650,46 @@ hub.<span class="f">collect</span>(data);</pre>
           <!-- Ops Skills -->
           <div>
             <h3 class="text-base font-semibold text-ink mb-6 flex items-center gap-2">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-              Operations & Leadership
+              <span style="color:#10b981;display:inline-flex"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>
+              Operations &amp; Leadership
             </h3>
-            
+
             <div class="mb-8">
-              <p class="text-sm font-medium text-muted mb-3">Management & Admin</p>
-              <div class="flex flex-wrap gap-2">
-                <span class="skill-pill">Team Supervision & Mentorship</span>
+              <p class="text-sm font-medium mb-3" style="color:#10b981"><span class="sk-dot" style="background:#10b981"></span>Management &amp; Admin</p>
+              <div class="flex flex-wrap gap-2" style="--pc:#10b981">
+                <span class="skill-pill">Team Supervision &amp; Mentorship</span>
                 <span class="skill-pill">SOP Development</span>
+                <span class="skill-pill">Cross-Functional Training</span>
                 <span class="skill-pill">Scale-up Operations</span>
                 <span class="skill-pill">HOA Financial Reporting</span>
                 <span class="skill-pill">Dispute Resolution</span>
                 <span class="skill-pill">Document Lifecycle Management</span>
+                <span class="skill-pill">Compliance Auditing</span>
               </div>
             </div>
 
-            <div>
-              <p class="text-sm font-medium text-muted mb-3">Community</p>
-              <div class="flex flex-wrap gap-2">
+            <div class="mb-8">
+              <p class="text-sm font-medium mb-3" style="color:#6366f1"><span class="sk-dot" style="background:#6366f1"></span>Support &amp; Communications</p>
+              <div class="flex flex-wrap gap-2" style="--pc:#6366f1">
+                <span class="skill-pill">High-Volume Ticket Lifecycle Management</span>
+                <span class="skill-pill">Queue Triage</span>
+                <span class="skill-pill">Stakeholder Communications</span>
+                <span class="skill-pill">Escalation Management</span>
+                <span class="skill-pill">Process Redesign</span>
+                <span class="skill-pill">Document Pipeline Architecture</span>
+              </div>
+            </div>
+
+            <div class="">
+              <p class="text-sm font-medium mb-3" style="color:#ec4899"><span class="sk-dot" style="background:#ec4899"></span>Community</p>
+              <div class="flex flex-wrap gap-2" style="--pc:#ec4899">
                 <span class="skill-pill">Engagement Strategy</span>
                 <span class="skill-pill">Event Coordination</span>
                 <span class="skill-pill">Content Creation</span>
+                <span class="skill-pill">Community Moderation</span>
+                <span class="skill-pill">Discord</span>
+                <span class="skill-pill">Facebook Groups &amp; Pages</span>
+                <span class="skill-pill">Telegram</span>
               </div>
             </div>
           </div>
@@ -594,7 +726,7 @@ hub.<span class="f">collect</span>(data);</pre>
             Education
           </h2>
           
-          <div class="bg-surface-card p-8 rounded-lg card-hover mb-6">
+          <div class="bg-surface-card p-8 rounded-lg card-hover mb-6" style="border-top:3px solid #8b5cf6">
             <h3 class="text-[22px] font-semibold text-ink mb-1" style="letter-spacing:-0.3px;">Leyte Normal University</h3>
             <p class="font-semibold text-ink mb-1">B.S. in Biology (Medical Biology)</p>
             <p class="text-sm text-muted mb-5 flex items-center gap-1">
@@ -603,14 +735,14 @@ hub.<span class="f">collect</span>(data);</pre>
             </p>
             
             <div class="flex flex-wrap gap-2">
-              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline">Cum Laude (1.47 GPA)</span>
-              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline">Charles Darwin Award</span>
-              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline">Best in Case Study</span>
-              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline">Practicum Proficiency</span>
+              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline chip-c" style="--pc:#8b5cf6">Cum Laude (1.47 GPA)</span>
+              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline chip-c" style="--pc:#10b981">Charles Darwin Award</span>
+              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline chip-c" style="--pc:#3b82f6">Best in Case Study</span>
+              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline chip-c" style="--pc:#fb923c">Practicum Proficiency</span>
             </div>
           </div>
 
-          <div class="bg-surface-card p-8 rounded-lg card-hover">
+          <div class="bg-surface-card p-8 rounded-lg card-hover" style="border-top:3px solid #3b82f6">
             <h3 class="text-[22px] font-semibold text-ink mb-1" style="letter-spacing:-0.3px;">ACLC College of Tacloban</h3>
             <p class="font-semibold text-ink mb-1">ICT - Programming</p>
             <p class="text-sm text-muted mb-5 flex items-center gap-1">
@@ -619,7 +751,7 @@ hub.<span class="f">collect</span>(data);</pre>
             </p>
             
             <div class="flex flex-wrap gap-2">
-              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline">With Honors</span>
+              <span class="bg-canvas text-ink text-[13px] font-medium px-3 py-1 rounded-pill border border-hairline chip-c" style="--pc:#8b5cf6">With Honors</span>
             </div>
           </div>
         </div>
@@ -629,21 +761,21 @@ hub.<span class="f">collect</span>(data);</pre>
           <h2 class="font-display d-md text-ink mb-8">
             Interests
           </h2>
-          <div class="bg-surface-card p-8 rounded-lg h-fit">
+          <div class="bg-surface-card p-8 rounded-lg h-fit" style="border-top:3px solid #ec4899">
             <p class="text-body mb-8 text-base">Beyond workflows and pipelines, here is what keeps me engaged and inspired:</p>
             
             <div class="flex flex-wrap gap-3">
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Inclusivity</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Technology</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Biology</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Community Dynamics</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Innovation</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Engagement</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Games</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Music</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Films</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Beaches</span>
-              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default">Travel</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#ec4899">Inclusivity</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#8b5cf6">Technology</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#8b5cf6">Biology</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#ec4899">Community Dynamics</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#8b5cf6">Innovation</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#ec4899">Engagement</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#10b981">Games</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#10b981">Music</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#10b981">Films</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#3b82f6">Beaches</span>
+              <span class="bg-canvas text-ink font-medium px-4 py-2 rounded-pill text-sm border border-hairline cursor-default chip-c" style="--pc:#3b82f6">Travel</span>
             </div>
           </div>
         </div>
@@ -652,7 +784,9 @@ hub.<span class="f">collect</span>(data);</pre>
 
       <!-- 6. FOOTER (lives inside the Education section, so it never covers it) -->
       <footer class="stack-card bg-surface-dark py-16 px-6 text-center text-on-dark-soft">
-      <h2 class="font-display d-md text-on-dark mb-6">Let's optimize your workflow.</h2>
+      <div class="flex justify-center mb-5"><svg class="footer-logo" viewBox="0 0 64 64" width="56" height="56" role="img" aria-label="Carl Pestilos monogram"><defs><linearGradient id="cp-line-f" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="54" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#1c1c1f" stroke="rgba(255,255,255,.14)"/><path d="M31.5 23.5 A12 12 0 1 0 31.5 40.5 L41 40.5 L41 19 L47 19 A7.25 7.25 0 0 1 47 33.5 L41 33.5" fill="none" stroke="url(#cp-line-f)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31.5" cy="23.5" r="3" fill="#fb923c"/><circle cx="41" cy="33.5" r="3" fill="#ec4899"/></svg></div>
+      <h2 class="font-display d-md text-on-dark mb-3">Let's optimize your workflow.</h2>
+      <p class="text-sm text-muted-soft mb-6">Based in Tacloban City, Philippines (GMT+8)</p>
       <a href="mailto:carlpestilos2@gmail.com" class="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-md bg-canvas text-ink text-sm font-semibold mb-10 active:bg-hairline transition-colors">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
         Get in touch
@@ -1030,7 +1164,7 @@ hub.<span class="f">collect</span>(data);</pre>
       .dots i.on { animation: none; background: #111111; }
       @keyframes join {
         0%, 8% { background: rgba(17, 17, 17, 0.12); transform: scale(0.7); }
-        22%, 85% { background: #3b82f6; transform: scale(1); }
+        22%, 85% { background: var(--hc, #3b82f6); transform: scale(1); }
         100% { background: rgba(17, 17, 17, 0.12); transform: scale(0.7); }
       }
 
@@ -1202,7 +1336,7 @@ hub.<span class="f">collect</span>(data);</pre>
         font-size: 11px; font-weight: 600;
         animation: srcOn 3.2s ease infinite; animation-delay: calc(var(--i) * .8s);
       }
-      @keyframes srcOn { 0% { background: #f5f5f5; transform: none; } 8% { background: #e5e7eb; transform: translateY(-2px); } 28%, 100% { background: #f5f5f5; transform: none; } }
+      @keyframes srcOn { 0% { background: var(--sb, #f5f5f5); transform: none; } 8% { background: var(--sh, #e5e7eb); transform: translateY(-2px); } 28%, 100% { background: var(--sb, #f5f5f5); transform: none; } }
       .cols i {
         position: relative; display: block; justify-self: center;
         width: 2px; height: 34px;
@@ -1567,7 +1701,7 @@ hub.<span class="f">collect</span>(data);</pre>
       @keyframes tally {
         0%, 4% { background: rgba(17, 17, 17, 0.12); transform: scale(.7); }
         12% { background: #3b82f6; transform: scale(1.3); }
-        22%, 80% { background: #111111; transform: scale(1); }
+        22%, 80% { background: var(--hc, #111111); transform: scale(1); }
         95%, 100% { background: rgba(17, 17, 17, 0.12); transform: scale(.7); }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -1626,13 +1760,13 @@ hub.<span class="f">collect</span>(data);</pre>
       @keyframes joinCycle {
         0% { background: rgba(17, 17, 17, 0.12); transform: scale(.7); }
         15% { background: #3b82f6; transform: scale(1.2); }
-        25%, 86% { background: #3b82f6; transform: scale(1); }
+        25%, 86% { background: var(--hc, #3b82f6); transform: scale(1); }
         96%, 100% { background: rgba(17, 17, 17, 0.12); transform: scale(.7); }
       }
       @keyframes tallyCycle {
         0% { background: rgba(17, 17, 17, 0.12); transform: scale(.7); }
         10% { background: #3b82f6; transform: scale(1.3); }
-        20%, 86% { background: #111111; transform: scale(1); }
+        20%, 86% { background: var(--hc, #111111); transform: scale(1); }
         96%, 100% { background: rgba(17, 17, 17, 0.12); transform: scale(.7); }
       }
 
@@ -1651,6 +1785,304 @@ hub.<span class="f">collect</span>(data);</pre>
 
       @media (prefers-reduced-motion: reduce) {
         .animate-fade-up { animation: none; opacity: 1; }
+      }
+
+      /* =====================================================
+         UPDATE: hero layout, colour, new infographic, toolkit
+         ===================================================== */
+
+      /* ---------- Hero: name + photo share a row on phones and tablets ---------- */
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas: "head photo" "body body";
+        column-gap: 18px;
+        row-gap: 24px;
+        align-items: center;
+      }
+      .hero-head { grid-area: head; min-width: 0; }
+      .hero-photo { grid-area: photo; justify-self: end; }
+      .hero-body { grid-area: body; }
+
+      @media (max-width: 1023px) {
+        .hero-head h1 { font-size: clamp(30px, 8vw, 64px); line-height: 1.05; }
+      }
+      .hero-role {
+        margin: 0;
+        font-weight: 600; letter-spacing: -0.3px; line-height: 1.25;
+        font-size: clamp(15px, 3.6vw, 22px);
+        color: #111111;
+      }
+      .hero-role-sub {
+        margin: 4px 0 0;
+        font-weight: 600; line-height: 1.3;
+        font-size: clamp(13px, 3vw, 18px);
+        background: linear-gradient(90deg, #8b5cf6, #ec4899 60%, #fb923c);
+        -webkit-background-clip: text; background-clip: text;
+        color: transparent; -webkit-text-fill-color: transparent;
+        width: fit-content;
+      }
+      .avatar {
+        width: clamp(92px, 22vw, 176px);
+        aspect-ratio: 1 / 1;
+        padding: 3px;
+        border-radius: 9999px;
+        background: conic-gradient(from 210deg, #8b5cf6, #ec4899, #fb923c, #10b981, #3b82f6, #8b5cf6);
+        box-shadow: 0 8px 24px rgba(139, 92, 246, 0.22);
+      }
+      .avatar-inner {
+        position: relative; width: 100%; height: 100%;
+        border-radius: 9999px; overflow: hidden;
+        background: #ffffff; border: 3px solid #ffffff;
+        display: flex; align-items: center; justify-content: center;
+      }
+      .avatar-fallback { font-size: clamp(26px, 6vw, 48px); }
+      @media (min-width: 1024px) {
+        .hero-grid {
+          grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+          grid-template-areas: "head photo" "body photo";
+          column-gap: 48px; row-gap: 0;
+        }
+        .hero-head { align-self: end; }
+        .hero-body { align-self: start; margin-top: 24px; }
+        .hero-photo { align-self: center; }
+        .avatar { width: 296px; }
+        .avatar-fallback { font-size: 72px; }
+      }
+      .hero-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+      .hero-chips span {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 4px 12px; border-radius: 9999px;
+        font-size: 12.5px; font-weight: 600; line-height: 1.4;
+        background: color-mix(in srgb, var(--c) 10%, #fff);
+        color: color-mix(in srgb, var(--c) 68%, #000);
+        border: 1px solid color-mix(in srgb, var(--c) 28%, #fff);
+      }
+      .hero-chips span::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
+
+      /* ---------- Hero infographic: raw data -> compliant property ---------- */
+      .wf { padding: 22px 18px 20px; }
+      @media (min-width: 768px) { .wf { padding: 36px 40px 34px; } }
+      .wf-code { margin: 0 0 26px; text-align: left; font: 12px/1.5 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #6b7280; }
+      .wf-code .c { color: #898989; }
+      .wf-code .g { color: #10b981; font-weight: 600; }
+      .wf-flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); counter-reset: wf; }
+      .wf-step { position: relative; counter-increment: wf; text-align: center; padding: 0 6px; }
+      .wf-node {
+        position: relative; z-index: 2;
+        display: flex; align-items: center; justify-content: center;
+        width: 56px; height: 56px; margin: 0 auto 12px;
+        border-radius: 18px;
+        color: var(--c);
+        background: color-mix(in srgb, var(--c) 13%, #fff);
+        border: 2px solid color-mix(in srgb, var(--c) 42%, #fff);
+        box-shadow: 0 6px 16px color-mix(in srgb, var(--c) 22%, transparent);
+      }
+      .wf-node::after {
+        content: counter(wf);
+        position: absolute; top: -8px; right: -8px;
+        width: 20px; height: 20px; border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        background: var(--c); color: #fff; border: 2px solid #fff;
+        font: 600 10px/1 Inter, system-ui, sans-serif;
+      }
+      .wf-step h4 { margin: 0 0 2px; font-size: 14px; font-weight: 600; color: #111111; letter-spacing: -0.2px; }
+      .wf-step p { margin: 0 0 8px; font-size: 12.5px; color: #6b7280; line-height: 1.4; }
+      .wf-step code {
+        display: inline-block; padding: 3px 9px; border-radius: 6px;
+        font: 600 10.5px/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        background: color-mix(in srgb, var(--c) 10%, #fff);
+        color: color-mix(in srgb, var(--c) 70%, #000);
+        border: 1px solid color-mix(in srgb, var(--c) 24%, #fff);
+        max-width: 100%; overflow-wrap: anywhere;
+      }
+      .wf-link {
+        position: absolute; z-index: 1;
+        top: 27px; left: calc(50% + 36px); right: calc(-50% + 36px);
+        height: 3px; border-radius: 9999px;
+        background: linear-gradient(90deg, color-mix(in srgb, var(--c) 40%, transparent), color-mix(in srgb, var(--n) 40%, transparent));
+      }
+      .wf-link::after {
+        content: ""; position: absolute; top: 50%; left: 0;
+        width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%;
+        background: var(--n);
+        box-shadow: 0 0 10px 3px color-mix(in srgb, var(--n) 55%, transparent);
+        opacity: 0;
+        animation: wfPacket 2.6s ease-in-out infinite;
+        animation-delay: calc(var(--i) * 0.55s);
+      }
+      @keyframes wfPacket {
+        0% { left: 0; opacity: 0; }
+        15%, 85% { opacity: 1; }
+        100% { left: calc(100% - 9px); opacity: 0; }
+      }
+      @keyframes wfPacketV {
+        0% { top: 0; opacity: 0; }
+        15%, 85% { opacity: 1; }
+        100% { top: calc(100% - 9px); opacity: 0; }
+      }
+      .wf-stats {
+        display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+        margin-top: 28px; padding-top: 24px; border-top: 1px solid #e5e7eb;
+      }
+      @media (min-width: 768px) { .wf-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 36px; padding-top: 28px; } }
+      .wf-stat {
+        padding: 14px 10px; border-radius: 12px; text-align: center;
+        background: color-mix(in srgb, var(--c) 8%, #fff);
+        border: 1px solid color-mix(in srgb, var(--c) 22%, #fff);
+      }
+      .wf-stat b {
+        display: block;
+        font-family: 'Cal Sans', Inter, system-ui, sans-serif; font-weight: 400; font-synthesis: none;
+        font-size: clamp(22px, 3.2vw, 30px); line-height: 1.1; letter-spacing: -0.5px; color: var(--c);
+      }
+      .wf-stat span { display: block; margin-top: 4px; font-size: 12px; font-weight: 500; color: #4b5563; line-height: 1.35; }
+
+      @media (max-width: 767px) {
+        .wf-flow { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+        .wf-step { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 14px; text-align: left; padding: 0; align-content: start; }
+        .wf-node { grid-row: 1 / span 3; margin: 0; }
+        .wf-step code { justify-self: start; }
+        .wf-link {
+          top: 60px; bottom: -18px; left: 26.5px; right: auto; width: 3px; height: auto;
+          background: linear-gradient(180deg, color-mix(in srgb, var(--c) 40%, transparent), color-mix(in srgb, var(--n) 40%, transparent));
+        }
+        .wf-link::after { left: 50%; top: 0; margin: 0 0 0 -4.5px; animation-name: wfPacketV; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wf-link::after { animation: none; opacity: 1; left: calc(50% - 4.5px); }
+      }
+
+      /* ---------- Colour: progress bar, nav, skill pills, chips ---------- */
+      #scroll-progress { background: linear-gradient(90deg, #8b5cf6, #3b82f6, #10b981, #fb923c, #ec4899); }
+      #dot-nav a { border-color: #8b5cf6; }
+      #dot-nav a.is-active { background: #8b5cf6; box-shadow: 0 0 0 3px #fff, 0 2px 6px rgba(139, 92, 246, 0.45); }
+      #top-nav a:hover { color: #8b5cf6; }
+      #top-nav a.is-active { color: #8b5cf6; }
+
+      .skill-pill {
+        background-color: color-mix(in srgb, var(--pc, #111111) 9%, #ffffff);
+        color: color-mix(in srgb, var(--pc, #111111) 72%, #000000);
+        border: 1px solid color-mix(in srgb, var(--pc, #111111) 22%, #ffffff);
+      }
+      .sk-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; vertical-align: 1px; }
+      .chip-c {
+        background-color: color-mix(in srgb, var(--pc) 10%, #ffffff) !important;
+        color: color-mix(in srgb, var(--pc) 70%, #000000) !important;
+        border-color: color-mix(in srgb, var(--pc) 26%, #ffffff) !important;
+      }
+      .exp-card li::marker { color: var(--ac); }
+      .loop svg { color: #8b5cf6; }
+      .footer-logo { display: block; }
+
+      /* generic fills and bars pick up colour */
+      .bar span { background: linear-gradient(90deg, #8b5cf6, #3b82f6); }
+      .term .bar span { background: linear-gradient(90deg, #10b981, #06b6d4); }
+      .bars i { background: linear-gradient(to top, var(--hc, #8b5cf6), color-mix(in srgb, var(--hc, #8b5cf6) 55%, #ffffff)); }
+      .fl-n.mid { background: #8b5cf6; border-color: #8b5cf6; }
+      .fl-n.end { background: #059669; border-color: #059669; }
+      .fl-l { background: repeating-linear-gradient(to bottom, rgba(139, 92, 246, 0.5) 0 3px, transparent 3px 6px); }
+      .tl { border-left-color: rgba(139, 92, 246, 0.5); }
+      .tl li:nth-child(1)::before { background: #8b5cf6; }
+      .tl li:nth-child(2)::before { background: #ec4899; }
+
+      /* ---------- Highlight cards: each gets its own colour ---------- */
+      .hl-card { --hc: #8b5cf6; position: relative; overflow: hidden; }
+      .hl-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--hc); }
+      .hl-card.mint { --hc: #10b981; }
+      .hl-card.blue { --hc: #3b82f6; }
+      .hl-card.amber { --hc: #fb923c; }
+      .hl-card.pink { --hc: #ec4899; }
+      .hl-card .bars i, .hl-card .bars.down i { background: linear-gradient(to top, var(--hc), color-mix(in srgb, var(--hc) 55%, #ffffff)); }
+      .hl-card .prog-ring .rg-fg { stroke: var(--hc); }
+      .hl-card .prog-ring .rg-bg { stroke: color-mix(in srgb, var(--hc) 16%, transparent); }
+      .hl-card .bar { background: color-mix(in srgb, var(--hc) 15%, transparent); }
+      .hl-card .bar span, .hl-card .bar span.to { background: var(--hc); }
+      .hl-card .dots i.on { background: var(--hc); }
+      @media (prefers-reduced-motion: reduce) {
+        .hl-card .dots.tally i { background: var(--hc); }
+      }
+
+      /* ---------- Process section: every stage has its own colour ---------- */
+      .stage:nth-of-type(1) { --sc: #8b5cf6; }
+      .stage:nth-of-type(2) { --sc: #3b82f6; }
+      .stage:nth-of-type(3) { --sc: #fb923c; }
+      .stage:nth-of-type(4) { --sc: #14b8a6; }
+      .stage:nth-of-type(5) { --sc: #ec4899; }
+      .stage:nth-of-type(6) { --sc: #06b6d4; }
+      .stage:nth-of-type(7) { --sc: #10b981; }
+      .spine-fill { background: linear-gradient(to bottom, #8b5cf6 0%, #3b82f6 18%, #fb923c 38%, #14b8a6 55%, #ec4899 74%, #10b981 100%); }
+      .stage.reached .node { background: var(--sc); border-color: var(--sc); color: #fff; box-shadow: 0 0 0 4px color-mix(in srgb, var(--sc) 20%, transparent); }
+      .stat {
+        background: color-mix(in srgb, var(--sc, #111111) 10%, #ffffff);
+        color: color-mix(in srgb, var(--sc, #111111) 65%, #000000);
+        border-color: color-mix(in srgb, var(--sc, #111111) 30%, #ffffff);
+      }
+      .stage .vis { border-top: 3px solid var(--sc); }
+      .vis-head::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--sc); flex-shrink: 0; }
+      .term .vis-head::before { display: none; }
+      .trk em { color: #8b5cf6; }
+      .pct { color: #8b5cf6; }
+      .hubbar { background: linear-gradient(90deg, #8b5cf6, #3b82f6); }
+      .hubbar em { color: #e0e7ff; }
+      .tabs b.on { background: #8b5cf6; border-color: #8b5cf6; }
+      .files .new { color: #be185d; }
+      .checks li { background: #ecfdf5; }
+      .srcs span:nth-child(1) { --sb: #f5f3ff; --sh: #ddd6fe; background: #f5f3ff; border-color: #ddd6fe; color: #6d28d9; }
+      .srcs span:nth-child(2) { --sb: #eff6ff; --sh: #bfdbfe; background: #eff6ff; border-color: #bfdbfe; color: #1d4ed8; }
+      .srcs span:nth-child(3) { --sb: #fff7ed; --sh: #fed7aa; background: #fff7ed; border-color: #fed7aa; color: #c2410c; }
+      .srcs span:nth-child(4) { --sb: #fdf2f8; --sh: #fbcfe8; background: #fdf2f8; border-color: #fbcfe8; color: #be185d; }
+      .cols i:nth-child(1)::after { background: #8b5cf6; box-shadow: 0 0 8px 2px rgba(139, 92, 246, 0.5); }
+      .cols i:nth-child(2)::after { background: #3b82f6; box-shadow: 0 0 8px 2px rgba(59, 130, 246, 0.5); }
+      .cols i:nth-child(3)::after { background: #fb923c; box-shadow: 0 0 8px 2px rgba(251, 146, 60, 0.5); }
+      .cols i:nth-child(4)::after { background: #ec4899; box-shadow: 0 0 8px 2px rgba(236, 72, 153, 0.5); }
+
+      /* ---------- Experience: custom automation toolkit ---------- */
+      .tk-head { margin: 40px 0 16px; }
+      .tk-head h3 { margin: 0 0 4px; }
+      .tk-head p { margin: 0; font-size: 14px; color: #6b7280; }
+      .tk-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-bottom: 24px; }
+      @media (min-width: 768px) {
+        .tk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .tk-wide { grid-column: 1 / -1; }
+      }
+      .tk-card {
+        background: #ffffff; border: 1px solid #e5e7eb; border-top: 3px solid var(--c);
+        border-radius: 12px; padding: 20px 20px 18px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); transition: box-shadow 0.2s ease;
+      }
+      .tk-card:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); }
+      .tk-card header { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 14px; }
+      .tk-ic {
+        flex-shrink: 0; width: 38px; height: 38px; border-radius: 10px;
+        display: flex; align-items: center; justify-content: center;
+        color: var(--c); background: color-mix(in srgb, var(--c) 14%, #fff);
+      }
+      .tk-ic svg { width: 20px; height: 20px; }
+      .tk-card h4 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: -0.2px; color: #111111; }
+      .tk-card header p { margin: 2px 0 0; font-size: 13px; line-height: 1.45; color: #6b7280; }
+      .tk-list { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 10px; }
+      @media (min-width: 768px) {
+        .tk-wide .tk-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .tk-wide .tk-list li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+      }
+      .tk-list li {
+        padding: 10px 12px; border-radius: 8px;
+        background: color-mix(in srgb, var(--c) 6%, #fff);
+        border-left: 3px solid color-mix(in srgb, var(--c) 55%, #fff);
+      }
+      .tk-list b { display: block; margin-bottom: 2px; font-size: 13px; color: #111111; }
+      .tk-list span { display: block; font-size: 12.5px; line-height: 1.5; color: #4b5563; }
+      .tk-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 13px; line-height: 1.5; color: #374151; }
+      .tk-points li { position: relative; padding-left: 18px; }
+      .tk-points li::before { content: ""; position: absolute; left: 0; top: 7px; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+      .tk-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+      .tk-tags span {
+        padding: 3px 9px; border-radius: 9999px;
+        font: 600 11.5px/1.4 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        background: color-mix(in srgb, var(--c) 10%, #fff);
+        color: color-mix(in srgb, var(--c) 68%, #000);
+        border: 1px solid color-mix(in srgb, var(--c) 25%, #fff);
       }
     </style>
 
